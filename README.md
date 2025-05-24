@@ -1,1 +1,1 @@
-# Intro-to-Gen-AI-and-RAG
+Genrative AI is an advanced technology!!!
